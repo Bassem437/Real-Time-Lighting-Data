@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  background: #ffffff;
+  color: #000000;
+}
+#map {
+  height: 93vh;
+  width: 100%;
+}
+h2 {
+  margin: 10px 0;
+}
